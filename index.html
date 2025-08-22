@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Quiz Interativo</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="quiz-container">
+    <!-- Barra de progresso -->
+    <div id="progress-container">
+      <div id="progress-text">Pergunta 1 de 4</div>
+      <div id="progress-bar">
+        <div id="progress-fill"></div>
+      </div>
+    </div>
+
+    <div id="quiz">
+      <div class="question" id="question">Pergunta aparecerá aqui</div>
+      <div class="answers" id="answers"></div>
+      <button id="next-btn">Próxima</button>
+      <button id="restart-btn">Jogar Novamente</button>
+    </div>
+  </div>
+
+
+  <div class="start-container" id="start-container">
+  <h2>Quiz interativo da nossa matéria de Fundamentos de Sistemas de Informação.</h2>
+  <p>Todo conteúdo aqui foi ministrado pela digníssima <span class="highlight2">Angelica de Souza Coimbra Franco</span> e é de <span class="highlight1">revisão para prova</span>!</p>
+  <button id="start-btn">Começar</button>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>

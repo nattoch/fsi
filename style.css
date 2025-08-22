@@ -1,0 +1,197 @@
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+  background: linear-gradient(135deg, #74ebd5 0%, #9face6 100%);
+}
+
+.quiz-container {
+  background: #ffffffcc;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  text-align: center;
+  max-width: 500px;
+  width: 100%;
+}
+
+/* Barra de progresso */
+#progress-container {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+#progress-text {
+  text-align: center;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #333;
+}
+
+#progress-bar {
+  width: 100%;
+  height: 14px;
+  background: #e0e0e0;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.2);
+}
+
+#progress-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(90deg, #ff6a00, #ee0979);
+  border-radius: 10px;
+  transition: width 0.5s ease-in-out;
+  animation: pulse 1.2s infinite alternate;
+}
+
+/* Animação de pulso */
+@keyframes pulse {
+  0% { transform: scaleY(1); }
+  50% { transform: scaleY(1.15); }
+  100% { transform: scaleY(1); }
+}
+
+.question {
+  font-size: 20px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.answers {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.answer-btn {
+  width: 80%;
+  margin: 10px 0;
+  padding: 15px;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #007BFF;
+  color: white;
+  font-size: 18px;
+  font-weight: bold;
+  transition: transform 0.2s, background 0.3s;
+}
+
+.answer-btn:hover {
+  background: #0056b3;
+  transform: scale(1.05);
+}
+
+.answer-btn.correct {
+  background: #28a745 !important;
+  color: white;
+}
+
+.answer-btn.wrong {
+  background: #dc3545 !important;
+  color: white;
+}
+
+#next-btn, #restart-btn {
+  margin-top: 25px;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+  display: none;
+  transition: transform 0.2s, background 0.3s;
+}
+
+#next-btn {
+  background: #ff9800;
+}
+
+#next-btn:hover {
+  background: #e68900;
+  transform: scale(1.05);
+}
+
+#restart-btn {
+  background: #28a745;
+}
+
+#restart-btn:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+
+.highlight1 {
+  color: #ff0000; /* cor que você quiser */
+}
+
+.highlight2 {
+  color: #009dff; /* cor que você quiser */
+}
+
+/* coloquei o botao do tema depois daqui */
+
+.start-container {
+  background: #ffffffcc;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+  text-align: center;
+  max-width: 400px;
+  width: 100%;
+}
+
+#start-btn {
+  margin-top: 20px;
+  padding: 15px 30px;
+  border: none;
+  border-radius: 12px;
+  font-size: 18px;
+  font-weight: bold;
+  background: #28a745;
+  color: white;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.3s;
+}
+
+#start-btn:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+
+/* Animação de bounce  */
+@keyframes bounce {
+  0%   { transform: scale(1); }
+  30%  { transform: scale(1.3); }
+  50%  { transform: scale(0.9); }
+  70%  { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+.bounce {
+  animation: bounce 0.5s ease;
+}
+
+/* Animação de shake (para o ❌) */
+@keyframes shake {
+  0% { transform: translateX(0); }
+  20% { transform: translateX(-5px); }
+  40% { transform: translateX(5px); }
+  60% { transform: translateX(-5px); }
+  80% { transform: translateX(5px); }
+  100% { transform: translateX(0); }
+}
+
+.shake {
+  animation: shake 0.4s ease;
+}
+
+
