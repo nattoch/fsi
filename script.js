@@ -23,7 +23,7 @@ const questions = [
 
   {
   question:"De acordo com Neócles Pedro dos Santos, um sistema pode ser analisado em termos de eficiência, eficácia e efetividade. Considere a analogia de um time de futebol: 1) Um time que domina a partida, joga bem, mas não consegue marcar gols, pode ser considerado. 2) Um time que joga mal, mas consegue marcar gols e vencer, pode ser considerado. 3) Um time que consegue jogar bem e atingir seus objetivos (gols e vitória), é considerado;",  
-    answers: ["Eficiente, eficaz e efetivo, respectivamente.", "Eficaz, eficiente e efetivo, respectivamente.", "Eficiente, eficaz e efetivo, respectivamente.", "Eficiente, ineficiente e eficaz, respectivamente."],
+    answers: ["Eficiente, eficaz e efetivo, respectivamente.", "Eficaz, eficiente e efetivo, respectivamente.", "Efetivo, eficiente e eficaz, respectivamente.", "Eficiente, ineficiente e eficaz, respectivamente."],
     correct: 0
   },
 
