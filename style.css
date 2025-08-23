@@ -194,4 +194,9 @@ body {
   animation: shake 0.4s ease;
 }
 
+#question {
+  white-space: pre-line;
+}
+
+
 
